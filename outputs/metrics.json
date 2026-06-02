@@ -1,0 +1,56 @@
+{
+  "task": "binary EEG cognitive-state decoding",
+  "labels": {
+    "0": "alert",
+    "1": "fatigued"
+  },
+  "n_epochs": 180,
+  "n_channels": 10,
+  "n_features": 56,
+  "holdout_accuracy": 0.9556,
+  "cross_validation_accuracy_mean": 0.9389,
+  "cross_validation_accuracy_std": 0.0208,
+  "top_10_features": [
+    {
+      "feature": "F3_theta_relpower",
+      "importance": 0.09675382812262043
+    },
+    {
+      "feature": "global_beta",
+      "importance": 0.07589599849011087
+    },
+    {
+      "feature": "Fp1_theta_relpower",
+      "importance": 0.07460632292783184
+    },
+    {
+      "feature": "F4_theta_relpower",
+      "importance": 0.07430836602559716
+    },
+    {
+      "feature": "global_theta_alpha",
+      "importance": 0.0714904722667201
+    },
+    {
+      "feature": "fatigue_ratio",
+      "importance": 0.06890991119543426
+    },
+    {
+      "feature": "O1_beta_relpower",
+      "importance": 0.058166748300486425
+    },
+    {
+      "feature": "Fp2_theta_relpower",
+      "importance": 0.040967149370292555
+    },
+    {
+      "feature": "P4_beta_relpower",
+      "importance": 0.03853977379808185
+    },
+    {
+      "feature": "O2_beta_relpower",
+      "importance": 0.032600268843131136
+    }
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       alert      0.957     0.957     0.957        23\n    fatigued      0.955     0.955     0.955        22\n\n    accuracy                          0.956        45\n   macro avg      0.956     0.956     0.956        45\nweighted avg      0.956     0.956     0.956        45\n"
+}
